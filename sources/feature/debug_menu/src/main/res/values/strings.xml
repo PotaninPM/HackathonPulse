@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="debug_menu_chuker_warning">Дебаг-панель — это инструмент отладки, требуемый в ТЗ. Доступен только в debug-версии приложения.</string>
+    <string name="debug_menu_chuker_title">Chucker</string>
+    <string name="debug_menu_chuker_text">Отслеживание сетевых запросов</string>
+    <string name="debug_menu_logcat_title">Logcat</string>
+    <string name="debug_menu_logcat_text">Логи приложения</string>
+    <string name="debug_menu_mocks_title">Мокирование</string>
+    <string name="debug_menu_mocks_text">Подмена запросов json-моками</string>
+    <string name="debug_menu_mocks_enabled">Включено</string>
+    <string name="debug_menu_mocks_disabled">Отключено</string>
+</resources>

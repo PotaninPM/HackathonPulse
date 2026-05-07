@@ -1,0 +1,50 @@
+{
+  "isSubscribed": false,
+  "user": {
+    "id": "11111111-1111-1111-1111-111111111111",
+    "nickname": "InvestorPro",
+    "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&h=150&fit=crop&q=80"
+  },
+  "posts": [
+    {
+      "type": "POST",
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "author": {
+        "id": "11111111-1111-1111-1111-111111111111",
+        "nickname": "InvestorPro",
+        "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&h=150&fit=crop&q=80"
+      },
+      "isSubscribed": true,
+      "text": "$AAPL Apple отчитался лучше ожиданий, выручка выросла на 8%. Думаю, акция пойдёт выше.",
+      "images": [
+        "https://images.unsplash.com/photo-1611174743420-3d7df880ce32?w=800&h=500&fit=crop&q=80"
+      ],
+      "stock": {
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
+        "logoUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.apple.com&size=128"
+      },
+      "likesCount": 42,
+      "reactionStatus": "LIKE"
+    },
+    {
+      "type": "POST",
+      "id": "f6a7b8c9-d0e1-2345-fabc-456789012345",
+      "author": {
+        "id": "11111111-1111-1111-1111-111111111111",
+        "nickname": "InvestorPro",
+        "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&h=150&fit=crop&q=80"
+      },
+      "isSubscribed": true,
+      "text": "Рынок волатилен, но я вижу хорошие точки входа в $SBER. Сбербанк продолжает показывать стабильную динамику.",
+      "images": null,
+      "stock": {
+        "ticker": "SBER",
+        "name": "Сбербанк",
+        "logoUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sberbank.ru&size=128"
+      },
+      "likesCount": 28,
+      "reactionStatus": null
+    }
+  ]
+}

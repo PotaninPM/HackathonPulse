@@ -1,0 +1,37 @@
+style:
+  ForbiddenComment:
+    active: true
+    comments:
+      - "TODO"
+      - "FIXME"
+
+  MaxLineLength:
+    active: true
+    maxLineLength: 120
+
+empty-blocks:
+  EmptyClassBlock:
+    active: true
+
+  EmptyFunctionBlock:
+    active: true
+
+exceptions:
+  SwallowedException:
+    active: true
+
+  TooGenericExceptionCaught:
+    active: true
+
+naming:
+  MatchingDeclarationName:
+    active: true
+  InvalidPackageDeclaration:
+    active: true
+
+custom-rules:
+  MaxLinesLimit:
+    active: true
+
+  PublicNonAbstractClasses:
+    active: true

@@ -1,0 +1,53 @@
+{
+  "myXp": 95,
+  "prizes": [
+    {
+      "id": "bb111111-1111-1111-1111-111111111111",
+      "prizeUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=200&h=200&fit=crop&q=80",
+      "name": "Акция Сбербанка",
+      "description": "Эту акцию ты можешь бла бла бла и потратить ее на бла бла бла люлюлю",
+      "xpNeeded": 50,
+      "isCollected": true
+    },
+    {
+      "id": "bb222222-2222-2222-2222-222222222222",
+      "prizeUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=200&h=200&fit=crop&q=80",
+      "name": "Акция Газпрома",
+      "description": "Эту акцию ты можешь бла бла бла и потратить ее на бла бла бла люлюлю",
+      "xpNeeded": 75,
+      "isCollected": true
+    },
+    {
+      "id": "bb333333-3333-3333-3333-333333333333",
+      "prizeUrl": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?w=200&h=200&fit=crop&q=80",
+      "name": "Акция Яндекса",
+      "description": "Эту акцию ты можешь бла бла бла и потратить ее на бла бла бла люлюлю",
+      "xpNeeded": 90,
+      "isCollected": false
+    },
+    {
+      "id": "bb111111-1111-1111-1111-111111111112",
+      "prizeUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=200&h=200&fit=crop&q=80",
+      "name": "Акция Сбербанка",
+      "description": "Эту акцию ты можешь бла бла бла и потратить ее на бла бла бла люлюлю",
+      "xpNeeded": 100,
+      "isCollected": false
+    },
+    {
+      "id": "bb222222-2222-2222-2222-222222222223",
+      "prizeUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=200&h=200&fit=crop&q=80",
+      "name": "Акция Газпрома",
+      "description": "Эту акцию ты можешь бла бла бла и потратить ее на бла бла бла люлюлю",
+      "xpNeeded": 120,
+      "isCollected": false
+    },
+    {
+      "id": "bb333333-3333-3333-3333-333333333323",
+      "prizeUrl": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?w=200&h=200&fit=crop&q=80",
+      "name": "Акция Яндекса",
+      "description": "Эту акцию ты можешь бла бла бла и потратить ее на бла бла бла люлюлю",
+      "xpNeeded": 200,
+      "isCollected": false
+    }
+  ]
+}

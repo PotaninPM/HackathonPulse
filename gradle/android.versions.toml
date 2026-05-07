@@ -1,0 +1,9 @@
+[versions]
+compileSdk = "36"
+minSdk = "26"
+targetSdk = "36"
+versionCode = "1"
+versionName = "1.0"
+java = "11"
+kotlinJvmTarget = "11"
+kotlinJvmTargetName = "JVM_11"

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen_open_profile">в профиль</string>
+    <string name="home_screen_open_lottie">Что-то новое</string>
+    <string name="home_screen_gamification_next_prize_title">До следующего подарка</string>
+    <string name="home_screen_gamification_days_streak_title">Призы за ежедневный вход</string>
+    <string name="home_screen_gamification_days_streak_received_today">Сегодня вы получили %1$d XP за ежедневный вход</string>
+    <string name="home_screen_gamification_days_streak_xp">+%1$s XP</string>
+    <string name="your_rewards">Ваш прогресс</string>
+    <string name="get">Взять</string>
+    <string name="xp_badge">%1$d XP</string>
+    <string name="make_done">Выполнить</string>
+    <string name="close">Закрыть</string>
+    <string name="to_get_you_need">Для получения необходимо\n%1$d XP</string>
+    <string name="already_get">Уже получено</string>
+    <string name="get_prize">Получить</string>
+    <string name="need_some_xp">Нужно %1$d XP</string>
+    <string name="default_error_title">Не удалось загрузить</string>
+    <string name="default_error_description">Проверьте подключение к сети</string>
+    <string name="default_error_button_text">Обновить</string>
+</resources>

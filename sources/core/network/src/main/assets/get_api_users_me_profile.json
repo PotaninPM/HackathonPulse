@@ -1,0 +1,55 @@
+{
+  "subscriptions": [
+    {
+      "id": "11111111-1111-1111-1111-111111111111",
+      "nickname": "InvestorPro",
+      "avatarUrl": "https://i.pravatar.cc/150?u=investorpro"
+    },
+    {
+      "id": "22222222-2222-2222-2222-222222222222",
+      "nickname": "FinanceDaily",
+      "avatarUrl": "https://i.pravatar.cc/150?u=financedaily"
+    }
+  ],
+  "likedContent": [
+    {
+      "type": "POST",
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "author": {
+        "id": "11111111-1111-1111-1111-111111111111",
+        "nickname": "InvestorPro",
+        "avatarUrl": "https://i.pravatar.cc/150?u=investorpro"
+      },
+      "isSubscribed": true,
+      "text": "$AAPL Apple отчитался лучше ожиданий, выручка выросла на 8%.",
+      "images": [
+        "https://images.unsplash.com/photo-1611174743420-3d7df880ce32?w=800&h=500&fit=crop&q=80"
+      ],
+      "stock": {
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
+        "logoUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.apple.com&size=128"
+      },
+      "likesCount": 42,
+      "reactionStatus": "LIKE"
+    }
+  ],
+  "prizes": [
+    {
+      "id": "bb111111-1111-1111-1111-111111111111",
+      "prizeUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=200&h=200&fit=crop&q=80",
+      "name": "Акция Сбербанка",
+      "description": "Бонусная акция за достижение в XP",
+      "xpNeeded": 50,
+      "isCollected": true
+    },
+    {
+      "id": "bb222222-2222-2222-2222-222222222222",
+      "prizeUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=200&h=200&fit=crop&q=80",
+      "name": "Акция Газпрома",
+      "description": "Бонусная акция за достижение в XP",
+      "xpNeeded": 75,
+      "isCollected": true
+    }
+  ]
+}

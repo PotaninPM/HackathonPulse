@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_likes_tab">Лайки</string>
+    <string name="profile_dev_badge">DEV</string>
+    <string name="profile_subscriptions_tab">Подписки</string>
+    <string name="profile_subscribe">Подписаться</string>
+    <string name="profile_cancel_subscription">Отписаться</string>
+    <string name="profile_empty_list">Здесь пока пусто</string>
+</resources>

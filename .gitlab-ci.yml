@@ -1,0 +1,38 @@
+image: ghcr.io/cirruslabs/android-sdk:34
+
+variables:
+  GRADLE_OPTS: "-Dorg.gradle.daemon=false -Dorg.gradle.parallel=true -Dorg.gradle.workers.max=2 -Dorg.gradle.caching=true"
+
+stages:
+  - lint
+  - build
+  - stub
+
+ci_stub:
+  stage: stub
+  script:
+    - echo "Echo"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+
+cache:
+  key:
+    files:
+      - gradle/wrapper/gradle-wrapper.properties
+      - gradle/libs.versions.toml
+  paths:
+    - .gradle/wrapper/
+    - .gradle/caches/
+  policy: pull-push
+
+build_debug_apk:
+  stage: build
+  script:
+    - ./gradlew assembleDebug $GRADLE_OPTS
+  artifacts:
+    when: always
+    expire_in: 2 day
+    paths:
+      - app/build/outputs/apk/debug/
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master" || $CI_COMMIT_BRANCH == "main"'

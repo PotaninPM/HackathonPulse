@@ -1,0 +1,54 @@
+{
+  "streakDays": 5,
+  "todayCheckedIn": false,
+  "myXp": 95,
+  "lastCheckInDate": "2026-03-15",
+  "nextRewardDays": 7,
+  "nextRewardXp": 50,
+  "preview": {
+    "cells": [
+      {
+        "dayNumber": 1,
+        "filled": true,
+        "hasReward": false,
+        "rewardXp": null
+      },
+      {
+        "dayNumber": 2,
+        "filled": true,
+        "hasReward": false,
+        "rewardXp": null
+      },
+      {
+        "dayNumber": 3,
+        "filled": true,
+        "hasReward": true,
+        "rewardXp": 15
+      },
+      {
+        "dayNumber": 4,
+        "filled": true,
+        "hasReward": false,
+        "rewardXp": null
+      },
+      {
+        "dayNumber": 5,
+        "filled": true,
+        "hasReward": false,
+        "rewardXp": null
+      },
+      {
+        "dayNumber": 6,
+        "filled": false,
+        "hasReward": false,
+        "rewardXp": null
+      },
+      {
+        "dayNumber": 7,
+        "filled": false,
+        "hasReward": true,
+        "rewardXp": 50
+      }
+    ]
+  }
+}

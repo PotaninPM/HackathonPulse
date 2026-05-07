@@ -1,0 +1,47 @@
+[
+  {
+    "id": "aa111111-1111-1111-1111-111111111111",
+    "isDone": true,
+    "description": "Прочитать 3 статьи в Пульсе и прокомментировать",
+    "rewardXp": 15,
+    "isCountable": true,
+    "currentStatus": 3,
+    "maxStatus": 3
+  },
+  {
+    "id": "aa222222-2222-2222-2222-222222222222",
+    "isDone": false,
+    "description": "Поставить 5 лайков на каждый пост у Андрея Малахова",
+    "rewardXp": 10,
+    "isCountable": true,
+    "currentStatus": 2,
+    "maxStatus": 5
+  },
+  {
+    "id": "aa333333-3333-3333-3333-333333333333",
+    "isDone": false,
+    "description": "Сыграть в игру \"Куда пойдёт акция\" и сделать первую ставку",
+    "rewardXp": 20,
+    "isCountable": false,
+    "currentStatus": 0,
+    "maxStatus": 1
+  },
+  {
+    "id": "aa333333-3333-3333-3333-333333333233",
+    "isDone": false,
+    "description": "Сыграть в игру \"Куда пойдёт акция\" и сделать первую ставку",
+    "rewardXp": 50,
+    "isCountable": false,
+    "currentStatus": 0,
+    "maxStatus": 1
+  },
+  {
+    "id": "aa444444-4444-4444-4444-444444444444",
+    "isDone": false,
+    "description": "Подписаться на 3 авторов каналов в Пульсе и написать комментарий",
+    "rewardXp": 25,
+    "isCountable": true,
+    "currentStatus": 1,
+    "maxStatus": 3
+  }
+]

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AuthorRow -->
+    <string name="feed_subscribe">Подписаться</string>
+    <string name="feed_subscribed">Отписаться</string>
+    <string name="feed_author_menu">Меню</string>
+    <string name="feed_item_summary_title">Рассказать простым языком</string>
+    <string name="feed_item_summary_error">Не удалось упростить</string>
+    <string name="feed_item_summary_ai_badge">Упрощено ИИ</string>
+    <string name="feed_item_images_list_steps_counter">%d/%d</string>
+
+    <!-- ReactionBar -->
+    <string name="feed_like">Нравится</string>
+    <string name="feed_dislike">Не нравится</string>
+    <string name="feed_comment">Комментарии</string>
+    <string name="feed_bookmark">В закладки</string>
+
+    <!-- ArticleCard -->
+    <string name="feed_article_show_more">Показать ещё</string>
+
+    <!-- GameCard -->
+    <string name="feed_game_answer_up">Рост</string>
+    <string name="feed_game_answer_down">Падение</string>
+    <string name="feed_game_correct">Правильно!</string>
+    <string name="feed_game_incorrect">Неправильно</string>
+    <string name="feed_game_badge">Тренажер</string>
+
+    <!-- RecommendationCard -->
+    <string name="feed_recommendations_title">Рекомендуем</string>
+
+    <!-- PostCard -->
+    <string name="feed_post_image">Изображение</string>
+    <string name="next_text">Далее</string>
+</resources>
